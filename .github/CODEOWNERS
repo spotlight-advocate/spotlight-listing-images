@@ -1,0 +1,5 @@
+# His words, 14:06 Jan 1: "Keep the CODEOWNERS approval rule with my personal GitHub account as the sole required approver, and scope it strictly to the safety files (`/.github/`, `/migrations/`, `/src/db/safeQuery.js`, and `CODEOWNERS`)". Q-270101-020 (the assistant 16:40; his 16:39: "Let's get it done with.").
+/.github/                 @spotlight-advocate
+/migrations/              @spotlight-advocate
+/src/db/safeQuery.js      @spotlight-advocate
+/CODEOWNERS               @spotlight-advocate
